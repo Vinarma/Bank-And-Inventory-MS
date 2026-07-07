@@ -1,0 +1,13 @@
+{
+  "name": "banking-and-inventory-management-root",
+  "version": "1.0.0",
+  "description": "Root for Banking and Inventory Management System",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix frontend && npm install --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev": "npx concurrently -k -n \"frontend,backend\" -c \"cyan,magenta\" \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "seed": "npm run seed --prefix backend"
+  }
+}
